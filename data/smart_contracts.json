@@ -574,13 +574,23 @@
         {
           "id": 16,
           "name": "Transfer Share Management Rights",
-          "fee": 100,
+          "fee": 1000000,
           "sourceIdentifier": "TransferShareManagementRights"
         },
         {
           "id": 17,
           "name": "Change Status of Market Place",
           "sourceIdentifier": "changeStatusOfMarketPlace"
+        },
+        {
+          "id": 18,
+          "name": "Configure Drop",
+          "sourceIdentifier": "configureDrop"
+        },
+        {
+          "id": 19,
+          "name": "Reveal Drop NFT",
+          "sourceIdentifier": "revealDropNFT"
         }
       ],
       "allowTransferShares": true,
