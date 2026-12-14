@@ -5,6 +5,16 @@
 
 * **smart_contracts:** refresh smart contracts data ([5ad4609](https://github.com/qubic/static/commit/5ad460913bf912e7f84a86f356b29f25e06908c6))
 
+## [1.34.2](https://github.com/qubic/static/compare/v1.34.1...v1.34.2) (2026-12-14)
+
+
+### Bug Fixes
+
+* harden smart contracts refresh against toggled and replaced contracts ([44c55f2](https://github.com/qubic/static/commit/44c55f25c3366db6368eefdcad9180e7310d925c))
+* harden smart contracts refresh against toggled and replaced contracts ([e6736a2](https://github.com/qubic/static/commit/e6736a29202444fcc32f7ea6d30f4fc0a288e545))
+* read fees from BEGIN_EPOCH and INITIALIZE defined with locals ([b91aedb](https://github.com/qubic/static/commit/b91aedbc15b0eb0b905253edc157eccac63d9301))
+* read fees from BEGIN_EPOCH and INITIALIZE defined with locals ([1fdcbb8](https://github.com/qubic/static/commit/1fdcbb8739f9fed71c12f149eeb55306852e9f18))
+
 ## [1.34.1](https://github.com/qubic/static/compare/v1.34.0...v1.34.1) (2026-11-03)
 
 
