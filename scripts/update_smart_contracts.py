@@ -381,6 +381,15 @@ def _find_brace_block(text: str, start: int) -> Optional[str]:
         end += 1
     return None
 
+def _find_method_body(text_nc: str, name: str) -> Optional[str]:
+    """
+    Body of a QPI method defined as NAME() or NAME_WITH_LOCALS(). A plain substring search
+    would also hit the `struct NAME_locals` declared right before the _WITH_LOCALS variant
+    and return that struct's body instead (Qbay BEGIN_EPOCH, QTREAT PRE_ACQUIRE_SHARES).
+    """
+    m = re.search(r"\b" + re.escape(name) + r"(?:_WITH_LOCALS)?\s*\(\s*\)", text_nc)
+    return _find_brace_block(text_nc, m.end()) if m else None
+
 def _extract_last_arg(text: str, call_pos: int) -> Optional[str]:
     """Extract the last argument from a function call starting at call_pos (position of the '(' char)."""
     paren_start = text.find("(", call_pos)
@@ -428,10 +437,7 @@ def _resolve_state_var_fee(text_nc: str, var_name: str) -> Optional[int]:
     )
 
     for method in ["BEGIN_EPOCH", "INITIALIZE"]:
-        pos = text_nc.find(method)
-        if pos == -1:
-            continue
-        body = _find_brace_block(text_nc, pos)
+        body = _find_method_body(text_nc, method)
         if not body:
             continue
 
@@ -518,11 +524,7 @@ def extract_allow_transfer_shares(text: str) -> bool:
     Returns True if output.allowTransfer = true, False otherwise (including if method doesn't exist).
     """
     text_nc = strip_comments(text)
-    marker = "PRE_ACQUIRE_SHARES"
-    pos = text_nc.find(marker)
-    if pos == -1:
-        return False
-    body = _find_brace_block(text_nc, pos)
+    body = _find_method_body(text_nc, "PRE_ACQUIRE_SHARES")
     if not body:
         return False
     m = ALLOW_TRANSFER_RE.search(body)
