@@ -5,6 +5,14 @@
 
 * **smart_contracts:** refresh smart contracts data ([5ad4609](https://github.com/qubic/static/commit/5ad460913bf912e7f84a86f356b29f25e06908c6))
 
+## [1.35.0](https://github.com/qubic/static/compare/v1.34.2...v1.35.0) (2026-12-15)
+
+
+### Features
+
+* **smart_contracts:** refresh smart contracts data ([31ef0e9](https://github.com/qubic/static/commit/31ef0e96d86602dc3005dd436bd42e6c2050f732))
+* **smart_contracts:** refresh smart contracts data ([29c25b0](https://github.com/qubic/static/commit/29c25b0f92090f1f46cd8adbda86fc049df66c54))
+
 ## [1.34.2](https://github.com/qubic/static/compare/v1.34.1...v1.34.2) (2026-12-14)
 
 
