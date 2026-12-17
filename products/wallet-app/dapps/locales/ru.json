@@ -23,5 +23,7 @@
     "nostromo_name": "Nostromo",
     "nostromo_description": "Торгуйте активами на Qubic с помощью прозрачных ончейн-аукционов.",
     "qubic_capital_name": "Qubic Capital",
-    "qubic_capital_description": "Управляемое сообществом участие в экосистеме Qubic."
+    "qubic_capital_description": "Управляемое сообществом участие в экосистеме Qubic.",
+    "qools_name": "Qools",
+    "qools_description": "Дашборд экосистемы Qubic, аналитика майнинга и QEarn, документация, а также ончейн-форум и E2EE-чат."
 }

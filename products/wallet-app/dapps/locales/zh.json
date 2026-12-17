@@ -23,5 +23,7 @@
     "nostromo_name": "Nostromo",
     "nostromo_description": "透過透明的鏈上拍賣在 Qubic 上交易資產。",
     "qubic_capital_name": "Qubic Capital",
-    "qubic_capital_description": "由社群治理的 Qubic 生態系統投資曝險。"
+    "qubic_capital_description": "由社群治理的 Qubic 生態系統投資曝險。",
+    "qools_name": "Qools",
+    "qools_description": "Qubic 生態儀表板、挖礦與 QEarn 分析、生態文件，以及鏈上論壇與端對端加密私訊。"
 }

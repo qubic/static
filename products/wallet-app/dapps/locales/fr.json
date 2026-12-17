@@ -23,5 +23,7 @@
     "nostromo_name": "Nostromo",
     "nostromo_description": "Échangez des actifs sur Qubic grâce à des enchères on-chain transparentes.",
     "qubic_capital_name": "Qubic Capital",
-    "qubic_capital_description": "Une exposition à l'écosystème Qubic gouvernée par la communauté."
+    "qubic_capital_description": "Une exposition à l'écosystème Qubic gouvernée par la communauté.",
+    "qools_name": "Qools",
+    "qools_description": "Tableau de bord Qubic, analyses minage et QEarn, documentation, forum et messagerie E2EE on-chain."
 }

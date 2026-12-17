@@ -23,5 +23,7 @@
     "nostromo_name": "Nostromo",
     "nostromo_description": "Handle Assets auf Qubic mit transparenten On-Chain-Auktionen.",
     "qubic_capital_name": "Qubic Capital",
-    "qubic_capital_description": "Gemeinschaftlich verwaltetes Engagement im Qubic-Ökosystem."
+    "qubic_capital_description": "Gemeinschaftlich verwaltetes Engagement im Qubic-Ökosystem.",
+    "qools_name": "Qools",
+    "qools_description": "Qubic-Ökosystem-Dashboard, Mining- & QEarn-Analysen, Dokumentation sowie On-Chain-Forum & E2EE-Chat."
 }
