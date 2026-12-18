@@ -5,6 +5,14 @@
 
 * **smart_contracts:** refresh smart contracts data ([5ad4609](https://github.com/qubic/static/commit/5ad460913bf912e7f84a86f356b29f25e06908c6))
 
+## [1.36.0](https://github.com/qubic/static/compare/v1.35.0...v1.36.0) (2026-12-18)
+
+
+### Features
+
+* **dapps:** add Qools dApp ([a2abe0b](https://github.com/qubic/static/commit/a2abe0bf02db639b03ed19c33ee9f6cf59f08ec8))
+* **dapps:** add Qools dApp ([828c4cd](https://github.com/qubic/static/commit/828c4cdd442b5acfe0bd9c367605af181dc12e83))
+
 ## [1.35.0](https://github.com/qubic/static/compare/v1.34.2...v1.35.0) (2026-12-15)
 
 
