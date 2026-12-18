@@ -23,5 +23,7 @@
     "nostromo_name": "Nostromo",
     "nostromo_description": "Şeffaf zincir üstü açık artırmalarla Qubic'te varlık alım satımı yapın.",
     "qubic_capital_name": "Qubic Capital",
-    "qubic_capital_description": "Qubic ekosistemine topluluk tarafından yönetilen yatırım imkânı."
+    "qubic_capital_description": "Qubic ekosistemine topluluk tarafından yönetilen yatırım imkânı.",
+    "qools_name": "Qools",
+    "qools_description": "Qubic ekosistem panosu, madencilik ve QEarn analizleri, dokümantasyon ile zincir üstü forum ve E2EE sohbet."
 }

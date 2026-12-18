@@ -106,6 +106,16 @@
             "platformVersions": {
                 "ios": "none"
             }
+        },
+        {
+            "id": "qools_app_id",
+            "nameId": "qools_name",
+            "icon": "https://www.qools.org/logo/logo.png",
+            "url": "https://www.qools.org/",
+            "descriptionId": "qools_description",
+            "platformVersions": {
+                "ios": "none"
+            }
         }
     ]
 }
